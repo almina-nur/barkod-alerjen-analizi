@@ -1,0 +1,11 @@
+# Defterin ürettiği veri, model ve raporlar
+barkod_alerjen/
+alerjen_ortak.py
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+catboost_info/
+.gradio/
+.DS_Store
